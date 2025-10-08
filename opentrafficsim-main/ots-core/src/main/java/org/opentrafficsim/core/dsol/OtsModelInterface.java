@@ -1,0 +1,35 @@
+package org.opentrafficsim.core.dsol;
+
+import org.djunits.value.vdouble.scalar.Duration;
+import org.opentrafficsim.core.network.Network;
+
+import nl.tudelft.simulation.dsol.model.DsolModel;
+
+/**
+ * OtsModelInterface described the generic properties of an OtsModel such as the network and the model name.
+ * <p>
+ * Copyright (c) 2013-2024 Delft University of Technology, PO Box 5, 2600 AA, Delft, the Netherlands. All rights reserved. <br>
+ * BSD-style license. See <a href="https://opentrafficsim.org/docs/license.html">OpenTrafficSim License</a>.
+ * </p>
+ * @author <a href="https://github.com/averbraeck">Alexander Verbraeck</a>
+ */
+public interface OtsModelInterface extends DsolModel<Duration, OtsSimulatorInterface>
+{
+    /**
+     * Return the traffic network for the simulation.
+     * @return the network.
+     */
+    Network getNetwork();
+
+    /**
+     * Return a very short description of the simulation.
+     * @return short description of the simulation
+     */
+    String getShortName();
+
+    /**
+     * Return a description of the simulation (HTML formatted).
+     * @return HTML text describing the simulation
+     */
+    String getDescription();
+}

@@ -1,0 +1,62 @@
+package org.opentrafficsim.editor.decoration.string;
+
+import java.io.File;
+import java.util.function.Function;
+
+import org.opentrafficsim.editor.OtsEditor;
+import org.opentrafficsim.editor.XsdTreeNode;
+
+/**
+ * Adds the included file name to the include node.
+ * <p>
+ * Copyright (c) 2023-2024 Delft University of Technology, PO Box 5, 2600 AA, Delft, the Netherlands. All rights reserved. <br>
+ * BSD-style license. See <a href="https://opentrafficsim.org/docs/license.html">OpenTrafficSim License</a>.
+ * </p>
+ * @author <a href="https://github.com/wjschakel">Wouter Schakel</a>
+ */
+public class XiIncludeStringFunction extends AbstractStringFunction
+{
+
+    /** */
+    private static final long serialVersionUID = 20230910L;
+
+    /**
+     * Constructor.
+     * @param editor editor.
+     */
+    public XiIncludeStringFunction(final OtsEditor editor)
+    {
+        super(editor, (n) -> n.getNodeName().equals("xi:include"));
+        setOverwrite(false);
+    }
+
+    @Override
+    public Function<XsdTreeNode, String> getStringFunction()
+    {
+        return (node) ->
+        {
+            if (node.getAttributeValue(0) == null)
+            {
+                return "";
+            }
+            File file = new File(node.getAttributeValue(0));
+            if (!file.isAbsolute())
+            {
+                file = new File(node.getRoot().getDirectory() + node.getAttributeValue(0));
+            }
+            if (!file.exists() && node.getAttributeValue(1) != null)
+            {
+                File file2 = new File(node.getAttributeValue(1));
+                if (!file2.isAbsolute())
+                {
+                    file2 = new File(node.getRoot().getDirectory() + node.getAttributeValue(1));
+                }
+                if (file2.exists())
+                {
+                    return file2.getName() + " [fallback]";
+                }
+            }
+            return file.getName();
+        };
+    }
+}
