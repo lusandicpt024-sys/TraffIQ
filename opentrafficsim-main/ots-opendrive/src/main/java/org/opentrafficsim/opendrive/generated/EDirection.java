@@ -24,7 +24,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_direction")
 @XmlEnum
-@SuppressWarnings("all") public enum EDirection {
+public enum EDirection {
 
     @XmlEnumValue("same")
     SAME("same"),

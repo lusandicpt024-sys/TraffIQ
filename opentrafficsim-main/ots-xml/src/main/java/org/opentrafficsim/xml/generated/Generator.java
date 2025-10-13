@@ -64,7 +64,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
     "randomStream"
 })
 @XmlRootElement(name = "Generator")
-@SuppressWarnings("all") public class Generator
+public class Generator
     implements Serializable
 {
 

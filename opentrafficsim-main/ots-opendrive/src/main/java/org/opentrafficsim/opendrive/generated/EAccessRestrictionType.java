@@ -36,7 +36,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_accessRestrictionType")
 @XmlEnum
-@SuppressWarnings("all") public enum EAccessRestrictionType {
+public enum EAccessRestrictionType {
 
     @XmlEnumValue("simulator")
     SIMULATOR("simulator"),

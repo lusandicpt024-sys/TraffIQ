@@ -31,7 +31,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "t_include")
-@SuppressWarnings("all") public class TInclude {
+public class TInclude {
 
     /**
      * Location of the file that is to be included

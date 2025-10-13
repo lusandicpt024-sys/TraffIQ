@@ -47,7 +47,7 @@ import org.opentrafficsim.xml.bindings.types.LengthType;
     "syncUpstream",
     "syncDownstream"
 })
-@SuppressWarnings("all") public class DashOffset
+public class DashOffset
     implements Serializable
 {
 

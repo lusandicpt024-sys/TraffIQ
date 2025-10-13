@@ -24,7 +24,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_junctionGroup_type")
 @XmlEnum
-@SuppressWarnings("all") public enum EJunctionGroupType {
+public enum EJunctionGroupType {
 
     @XmlEnumValue("roundabout")
     ROUNDABOUT("roundabout"),

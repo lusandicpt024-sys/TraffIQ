@@ -50,7 +50,7 @@ import org.opentrafficsim.xml.bindings.types.LaneKeepingPolicyType;
     org.opentrafficsim.xml.generated.Link.RoadLayout.class,
     org.opentrafficsim.xml.generated.RoadLayout.class
 })
-@SuppressWarnings("all") public class BasicRoadLayout
+public class BasicRoadLayout
     implements Serializable
 {
 

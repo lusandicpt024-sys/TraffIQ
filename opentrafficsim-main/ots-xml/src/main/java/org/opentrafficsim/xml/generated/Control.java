@@ -121,7 +121,7 @@ import org.opentrafficsim.xml.bindings.types.GraphicsTypeType;
     "trafCod"
 })
 @XmlRootElement(name = "Control")
-@SuppressWarnings("all") public class Control
+public class Control
     implements Serializable
 {
 

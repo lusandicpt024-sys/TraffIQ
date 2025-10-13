@@ -27,7 +27,7 @@ import jakarta.xml.bind.annotation.XmlType;
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "")
 @XmlRootElement(name = "LaneType")
-@SuppressWarnings("all") public class LaneType
+public class LaneType
     extends GtuCompatibleInfraType
     implements Serializable
 {

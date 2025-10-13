@@ -25,7 +25,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_roadMarkRule")
 @XmlEnum
-@SuppressWarnings("all") public enum ERoadMarkRule {
+public enum ERoadMarkRule {
 
     @XmlEnumValue("no passing")
     NO_PASSING("no passing"),

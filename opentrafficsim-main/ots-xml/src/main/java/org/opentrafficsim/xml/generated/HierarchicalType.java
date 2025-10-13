@@ -35,7 +35,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
     GtuCompatibleInfraType.class,
     GtuType.class
 })
-@SuppressWarnings("all") public class HierarchicalType
+public class HierarchicalType
     extends Type
     implements Serializable
 {

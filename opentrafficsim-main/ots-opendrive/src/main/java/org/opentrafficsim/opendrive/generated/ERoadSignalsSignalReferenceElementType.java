@@ -24,7 +24,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_road_signals_signal_reference_elementType")
 @XmlEnum
-@SuppressWarnings("all") public enum ERoadSignalsSignalReferenceElementType {
+public enum ERoadSignalsSignalReferenceElementType {
 
     @XmlEnumValue("object")
     OBJECT("object"),

@@ -117,7 +117,7 @@ import jakarta.xml.bind.annotation.XmlType;
     TRoadSignalsSignalReference.class,
     THeaderOffset.class
 })
-@SuppressWarnings("all") public abstract class OpenDriveElement {
+public abstract class OpenDriveElement {
 
 
 }

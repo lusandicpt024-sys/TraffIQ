@@ -30,7 +30,7 @@ import org.opentrafficsim.xml.bindings.types.BooleanType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "ParameterTypeBoolean")
-@SuppressWarnings("all") public class ParameterTypeBoolean
+public class ParameterTypeBoolean
     extends ParameterType
     implements Serializable
 {

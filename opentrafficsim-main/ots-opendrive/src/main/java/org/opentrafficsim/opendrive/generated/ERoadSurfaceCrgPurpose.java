@@ -24,7 +24,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_road_surface_CRG_purpose")
 @XmlEnum
-@SuppressWarnings("all") public enum ERoadSurfaceCrgPurpose {
+public enum ERoadSurfaceCrgPurpose {
 
     @XmlEnumValue("elevation")
     ELEVATION("elevation"),

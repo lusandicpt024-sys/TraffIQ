@@ -39,7 +39,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "signalReference",
     "gAdditionalData"
 })
-@SuppressWarnings("all") public class TRoadSignals
+public class TRoadSignals
     extends OpenDriveElement
 {
 

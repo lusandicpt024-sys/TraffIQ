@@ -36,7 +36,7 @@ import org.opentrafficsim.xml.bindings.types.Point2dType;
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "")
 @XmlRootElement(name = "Node")
-@SuppressWarnings("all") public class Node
+public class Node
     implements Serializable
 {
 

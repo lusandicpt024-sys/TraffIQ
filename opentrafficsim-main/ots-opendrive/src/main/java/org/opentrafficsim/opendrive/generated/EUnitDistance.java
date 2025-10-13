@@ -26,7 +26,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_unitDistance")
 @XmlEnum
-@SuppressWarnings("all") public enum EUnitDistance {
+public enum EUnitDistance {
 
     @XmlEnumValue("m")
     M("m"),

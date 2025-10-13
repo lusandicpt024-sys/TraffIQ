@@ -39,7 +39,7 @@ import jakarta.xml.bind.annotation.XmlType;
     LinkType.class,
     LaneType.class
 })
-@SuppressWarnings("all") public class GtuCompatibleInfraType
+public class GtuCompatibleInfraType
     extends HierarchicalType
     implements Serializable
 {

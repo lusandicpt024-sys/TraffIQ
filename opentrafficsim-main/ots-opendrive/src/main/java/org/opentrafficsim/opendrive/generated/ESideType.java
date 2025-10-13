@@ -26,7 +26,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_sideType")
 @XmlEnum
-@SuppressWarnings("all") public enum ESideType {
+public enum ESideType {
 
     @XmlEnumValue("left")
     LEFT("left"),

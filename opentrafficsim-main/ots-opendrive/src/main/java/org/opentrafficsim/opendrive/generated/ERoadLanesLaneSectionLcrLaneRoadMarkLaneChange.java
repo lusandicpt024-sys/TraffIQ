@@ -26,7 +26,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_road_lanes_laneSection_lcr_lane_roadMark_laneChange")
 @XmlEnum
-@SuppressWarnings("all") public enum ERoadLanesLaneSectionLcrLaneRoadMarkLaneChange {
+public enum ERoadLanesLaneSectionLcrLaneRoadMarkLaneChange {
 
     @XmlEnumValue("increase")
     INCREASE("increase"),

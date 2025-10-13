@@ -37,7 +37,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "scenario"
 })
 @XmlRootElement(name = "Scenarios")
-@SuppressWarnings("all") public class Scenarios
+public class Scenarios
     implements Serializable
 {
 

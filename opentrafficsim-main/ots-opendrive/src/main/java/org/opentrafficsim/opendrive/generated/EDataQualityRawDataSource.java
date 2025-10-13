@@ -25,7 +25,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_dataQuality_RawData_Source")
 @XmlEnum
-@SuppressWarnings("all") public enum EDataQualityRawDataSource {
+public enum EDataQualityRawDataSource {
 
     @XmlEnumValue("sensor")
     SENSOR("sensor"),

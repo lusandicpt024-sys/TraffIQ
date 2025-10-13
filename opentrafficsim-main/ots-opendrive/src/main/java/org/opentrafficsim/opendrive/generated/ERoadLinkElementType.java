@@ -24,7 +24,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_road_link_elementType")
 @XmlEnum
-@SuppressWarnings("all") public enum ERoadLinkElementType {
+public enum ERoadLinkElementType {
 
     @XmlEnumValue("road")
     ROAD("road"),

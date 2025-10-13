@@ -22,7 +22,7 @@ import jakarta.xml.bind.annotation.XmlRegistry;
  * 
  */
 @XmlRegistry
-@SuppressWarnings("all") public class ObjectFactory {
+public class ObjectFactory {
 
     private static final QName _THeaderGeoReferenceInclude_QNAME = new QName("http://code.asam.net/simulation/standard/opendrive_schema", "include");
     private static final QName _THeaderGeoReferenceUserData_QNAME = new QName("http://code.asam.net/simulation/standard/opendrive_schema", "userData");

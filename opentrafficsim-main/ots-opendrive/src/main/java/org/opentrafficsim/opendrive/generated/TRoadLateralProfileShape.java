@@ -35,7 +35,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "t_road_lateralProfile_shape")
-@SuppressWarnings("all") public class TRoadLateralProfileShape
+public class TRoadLateralProfileShape
     extends OpenDriveElement
 {
 

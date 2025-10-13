@@ -55,7 +55,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "sink"
 })
 @XmlRootElement(name = "Demand")
-@SuppressWarnings("all") public class Demand
+public class Demand
     implements Serializable
 {
 

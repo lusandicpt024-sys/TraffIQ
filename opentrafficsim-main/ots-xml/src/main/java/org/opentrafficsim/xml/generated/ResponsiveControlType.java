@@ -85,7 +85,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
 @XmlSeeAlso({
     org.opentrafficsim.xml.generated.Control.TrafCod.class
 })
-@SuppressWarnings("all") public class ResponsiveControlType
+public class ResponsiveControlType
     extends ControlType
     implements Serializable
 {

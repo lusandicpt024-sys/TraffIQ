@@ -42,7 +42,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
 @XmlType(name = "TrafficLightType", propOrder = {
     "turnOnRed"
 })
-@SuppressWarnings("all") public class TrafficLightType
+public class TrafficLightType
     implements Serializable
 {
 

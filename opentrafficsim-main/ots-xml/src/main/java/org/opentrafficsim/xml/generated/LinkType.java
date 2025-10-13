@@ -35,7 +35,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "speedLimit"
 })
 @XmlRootElement(name = "LinkType")
-@SuppressWarnings("all") public class LinkType
+public class LinkType
     extends GtuCompatibleInfraType
     implements Serializable
 {

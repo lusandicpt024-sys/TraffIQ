@@ -32,7 +32,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "t_road_objects_object_material")
-@SuppressWarnings("all") public class TRoadObjectsObjectMaterial
+public class TRoadObjectsObjectMaterial
     extends OpenDriveElement
 {
 

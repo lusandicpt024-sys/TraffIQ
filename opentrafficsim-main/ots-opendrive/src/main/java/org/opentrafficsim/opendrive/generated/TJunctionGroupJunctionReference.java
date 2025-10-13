@@ -30,7 +30,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "t_junctionGroup_junctionReference")
-@SuppressWarnings("all") public class TJunctionGroupJunctionReference
+public class TJunctionGroupJunctionReference
     extends OpenDriveElement
 {
 

@@ -25,7 +25,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_unitSpeed")
 @XmlEnum
-@SuppressWarnings("all") public enum EUnitSpeed {
+public enum EUnitSpeed {
 
     @XmlEnumValue("m/s")
     M_S("m/s"),

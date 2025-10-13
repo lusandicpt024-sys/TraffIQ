@@ -35,7 +35,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "linkType"
 })
 @XmlRootElement(name = "LinkTypes")
-@SuppressWarnings("all") public class LinkTypes implements Serializable
+public class LinkTypes implements Serializable
 {
 
     private static final long serialVersionUID = 10102L;

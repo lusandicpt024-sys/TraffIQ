@@ -51,7 +51,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "offset",
     "gAdditionalData"
 })
-@SuppressWarnings("all") public class THeader
+public class THeader
     extends OpenDriveElement
 {
 

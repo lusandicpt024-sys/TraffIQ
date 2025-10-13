@@ -32,7 +32,7 @@ import jakarta.xml.bind.annotation.XmlType;
 @XmlSeeAlso({
     HierarchicalType.class
 })
-@SuppressWarnings("all") public class Type
+public class Type
     implements Serializable
 {
 

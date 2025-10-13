@@ -37,7 +37,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "elevation",
     "gAdditionalData"
 })
-@SuppressWarnings("all") public class TRoadElevationProfile
+public class TRoadElevationProfile
     extends OpenDriveElement
 {
 

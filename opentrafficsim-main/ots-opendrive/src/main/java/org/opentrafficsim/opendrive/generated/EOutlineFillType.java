@@ -29,7 +29,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_outlineFillType")
 @XmlEnum
-@SuppressWarnings("all") public enum EOutlineFillType {
+public enum EOutlineFillType {
 
     @XmlEnumValue("grass")
     GRASS("grass"),

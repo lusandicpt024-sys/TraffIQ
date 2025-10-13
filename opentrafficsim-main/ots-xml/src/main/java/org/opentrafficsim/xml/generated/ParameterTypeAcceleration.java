@@ -30,7 +30,7 @@ import org.opentrafficsim.xml.bindings.types.AccelerationType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "ParameterTypeAcceleration")
-@SuppressWarnings("all") public class ParameterTypeAcceleration
+public class ParameterTypeAcceleration
     extends ParameterType
     implements Serializable
 {

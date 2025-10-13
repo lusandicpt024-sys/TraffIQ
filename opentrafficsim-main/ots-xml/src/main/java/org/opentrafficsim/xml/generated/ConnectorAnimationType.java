@@ -40,7 +40,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
 @XmlSeeAlso({
     LinkAnimationType.class
 })
-@SuppressWarnings("all") public class ConnectorAnimationType
+public class ConnectorAnimationType
     implements Serializable
 {
 

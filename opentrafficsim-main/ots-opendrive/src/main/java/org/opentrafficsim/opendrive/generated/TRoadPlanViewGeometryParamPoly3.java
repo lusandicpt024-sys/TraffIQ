@@ -38,7 +38,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "t_road_planView_geometry_paramPoly3")
-@SuppressWarnings("all") public class TRoadPlanViewGeometryParamPoly3
+public class TRoadPlanViewGeometryParamPoly3
     extends OpenDriveElement
 {
 

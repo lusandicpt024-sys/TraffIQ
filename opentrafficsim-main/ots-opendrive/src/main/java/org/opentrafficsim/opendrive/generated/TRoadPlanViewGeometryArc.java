@@ -30,7 +30,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "t_road_planView_geometry_arc")
-@SuppressWarnings("all") public class TRoadPlanViewGeometryArc
+public class TRoadPlanViewGeometryArc
     extends OpenDriveElement
 {
 

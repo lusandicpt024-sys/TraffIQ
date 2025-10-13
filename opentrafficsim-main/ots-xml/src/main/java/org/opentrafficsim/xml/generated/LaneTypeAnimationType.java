@@ -33,7 +33,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "LaneTypeAnimationType")
-@SuppressWarnings("all") public class LaneTypeAnimationType
+public class LaneTypeAnimationType
     implements Serializable
 {
 

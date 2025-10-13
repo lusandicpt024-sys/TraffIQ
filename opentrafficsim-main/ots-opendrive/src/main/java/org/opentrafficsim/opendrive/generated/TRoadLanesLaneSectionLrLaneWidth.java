@@ -36,7 +36,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "t_road_lanes_laneSection_lr_lane_width")
-@SuppressWarnings("all") public class TRoadLanesLaneSectionLrLaneWidth
+public class TRoadLanesLaneSectionLrLaneWidth
     extends OpenDriveElement
 {
 

@@ -53,7 +53,7 @@ import org.opentrafficsim.opendrive.bindings.StripeTypeAdapter;
     "explicit",
     "gAdditionalData"
 })
-@SuppressWarnings("all") public class TRoadLanesLaneSectionLcrLaneRoadMark
+public class TRoadLanesLaneSectionLcrLaneRoadMark
     extends OpenDriveElement
 {
 

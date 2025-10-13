@@ -152,7 +152,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
     "headwayGtuType",
     "mental"
 })
-@SuppressWarnings("all") public class PerceptionType
+public class PerceptionType
     implements Serializable
 {
 

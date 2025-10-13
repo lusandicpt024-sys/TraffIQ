@@ -422,7 +422,7 @@ import org.opentrafficsim.xml.bindings.types.TailgatingType;
     "strategicalPlanner",
     "tacticalPlanner"
 })
-@SuppressWarnings("all") public class ModelType
+public class ModelType
     implements Serializable
 {
 

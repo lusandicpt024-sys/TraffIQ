@@ -38,7 +38,7 @@ import jakarta.xml.bind.annotation.XmlType;
 @XmlType(name = "t_road_railroad_switch_partner", propOrder = {
     "gAdditionalData"
 })
-@SuppressWarnings("all") public class TRoadRailroadSwitchPartner
+public class TRoadRailroadSwitchPartner
     extends OpenDriveElement
 {
 

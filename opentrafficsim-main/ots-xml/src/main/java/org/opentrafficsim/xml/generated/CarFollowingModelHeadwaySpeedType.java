@@ -33,7 +33,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "desiredHeadwayModel",
     "desiredSpeedModel"
 })
-@SuppressWarnings("all") public class CarFollowingModelHeadwaySpeedType
+public class CarFollowingModelHeadwaySpeedType
     implements Serializable
 {
 

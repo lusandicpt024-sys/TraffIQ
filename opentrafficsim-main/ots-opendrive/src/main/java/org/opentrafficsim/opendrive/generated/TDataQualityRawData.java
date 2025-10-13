@@ -34,7 +34,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "t_dataQuality_RawData")
-@SuppressWarnings("all") public class TDataQualityRawData {
+public class TDataQualityRawData {
 
     /**
      * Date of the delivery of raw data, to be given in ISO 8601 notification (YYYY-MM-DDTHH:MM:SS) [9]. Time-of-day may be omitted

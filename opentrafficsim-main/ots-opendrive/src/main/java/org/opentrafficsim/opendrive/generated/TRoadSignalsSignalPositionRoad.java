@@ -36,7 +36,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "t_road_signals_signal_positionRoad")
-@SuppressWarnings("all") public class TRoadSignalsSignalPositionRoad
+public class TRoadSignalsSignalPositionRoad
     extends OpenDriveElement
 {
 

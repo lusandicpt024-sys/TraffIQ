@@ -35,7 +35,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "error",
     "rawData"
 })
-@SuppressWarnings("all") public class TDataQuality {
+public class TDataQuality {
 
     protected TDataQualityError error;
     protected TDataQualityRawData rawData;

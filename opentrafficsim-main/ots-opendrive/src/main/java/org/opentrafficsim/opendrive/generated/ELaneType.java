@@ -50,7 +50,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_laneType")
 @XmlEnum
-@SuppressWarnings("all") public enum ELaneType {
+public enum ELaneType {
 
 
     /**

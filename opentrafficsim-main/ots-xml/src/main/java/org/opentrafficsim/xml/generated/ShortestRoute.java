@@ -66,7 +66,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
     "to"
 })
 @XmlRootElement(name = "ShortestRoute")
-@SuppressWarnings("all") public class ShortestRoute
+public class ShortestRoute
     implements Serializable
 {
 

@@ -38,7 +38,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
     "generation",
     "defined"
 })
-@SuppressWarnings("all") public class RandomStreamSource
+public class RandomStreamSource
     implements Serializable
 {
 

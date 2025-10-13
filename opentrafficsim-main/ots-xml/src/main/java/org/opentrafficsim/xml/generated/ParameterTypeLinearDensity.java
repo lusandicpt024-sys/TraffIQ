@@ -30,7 +30,7 @@ import org.opentrafficsim.xml.bindings.types.LinearDensityType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "ParameterTypeLinearDensity")
-@SuppressWarnings("all") public class ParameterTypeLinearDensity
+public class ParameterTypeLinearDensity
     extends ParameterType
     implements Serializable
 {

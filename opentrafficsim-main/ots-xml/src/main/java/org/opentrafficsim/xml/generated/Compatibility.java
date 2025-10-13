@@ -35,7 +35,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "")
 @XmlRootElement(name = "Compatibility")
-@SuppressWarnings("all") public class Compatibility
+public class Compatibility
     implements Serializable
 {
 

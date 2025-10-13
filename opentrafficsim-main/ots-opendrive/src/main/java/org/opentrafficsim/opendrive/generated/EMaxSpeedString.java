@@ -24,7 +24,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_maxSpeedString")
 @XmlEnum
-@SuppressWarnings("all") public enum EMaxSpeedString {
+public enum EMaxSpeedString {
 
     @XmlEnumValue("no limit")
     NO_LIMIT("no limit"),

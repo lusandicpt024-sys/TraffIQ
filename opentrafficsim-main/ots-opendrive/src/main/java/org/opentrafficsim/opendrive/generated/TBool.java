@@ -24,7 +24,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "t_bool")
 @XmlEnum
-@SuppressWarnings("all") public enum TBool {
+public enum TBool {
 
     @XmlEnumValue("true")
     TRUE("true"),

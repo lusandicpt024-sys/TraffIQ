@@ -34,7 +34,7 @@ import org.opentrafficsim.xml.bindings.types.LinearDensityUnitType;
 @XmlSeeAlso({
     org.opentrafficsim.xml.generated.ModelType.ModelParameters.LinearDensityDist.class
 })
-@SuppressWarnings("all") public class LinearDensityDistType
+public class LinearDensityDistType
     extends ConstantDistType
     implements Serializable
 {

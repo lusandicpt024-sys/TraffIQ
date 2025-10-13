@@ -33,7 +33,7 @@ import org.opentrafficsim.xml.bindings.types.Point2dType;
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "")
 @XmlRootElement(name = "Centroid")
-@SuppressWarnings("all") public class Centroid
+public class Centroid
     implements Serializable
 {
 

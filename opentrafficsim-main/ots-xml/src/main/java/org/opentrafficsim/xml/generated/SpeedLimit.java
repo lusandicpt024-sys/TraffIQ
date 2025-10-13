@@ -35,7 +35,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "")
 @XmlRootElement(name = "SpeedLimit")
-@SuppressWarnings("all") public class SpeedLimit
+public class SpeedLimit
     implements Serializable
 {
 

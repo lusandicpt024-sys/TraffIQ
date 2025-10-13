@@ -37,7 +37,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "border",
     "gAdditionalData"
 })
-@SuppressWarnings("all") public class TRoadObjectsObjectBorders
+public class TRoadObjectsObjectBorders
     extends OpenDriveElement
 {
 

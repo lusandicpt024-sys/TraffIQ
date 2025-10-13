@@ -39,7 +39,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "LayerToggleType")
-@SuppressWarnings("all") public class LayerToggleType
+public class LayerToggleType
     implements Serializable
 {
 

@@ -60,7 +60,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
     "control",
     "modelIdReferral"
 })
-@SuppressWarnings("all") public class ScenarioType
+public class ScenarioType
     implements Serializable
 {
 

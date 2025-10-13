@@ -44,7 +44,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "StripeCompatibility")
-@SuppressWarnings("all") public class StripeCompatibility
+public class StripeCompatibility
     implements Serializable
 {
 

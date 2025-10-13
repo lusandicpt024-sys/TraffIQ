@@ -35,7 +35,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "randomStream"
 })
 @XmlRootElement(name = "RandomStreams")
-@SuppressWarnings("all") public class RandomStreams
+public class RandomStreams
     implements Serializable
 {
 

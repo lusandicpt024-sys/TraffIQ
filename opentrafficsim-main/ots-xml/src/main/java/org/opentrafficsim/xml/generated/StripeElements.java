@@ -79,7 +79,7 @@ import org.opentrafficsim.xml.bindings.types.ColorType;
 @XmlType(name = "StripeElements", propOrder = {
     "lineOrGap"
 })
-@SuppressWarnings("all") public class StripeElements
+public class StripeElements
     implements Serializable
 {
 

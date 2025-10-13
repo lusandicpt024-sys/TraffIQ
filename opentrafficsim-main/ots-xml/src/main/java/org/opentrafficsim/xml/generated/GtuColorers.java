@@ -75,7 +75,7 @@ import org.opentrafficsim.xml.bindings.types.ClassType;
     "defaultOrIncentiveOrClazz"
 })
 @XmlRootElement(name = "GtuColorers")
-@SuppressWarnings("all") public class GtuColorers
+public class GtuColorers
     implements Serializable
 {
 

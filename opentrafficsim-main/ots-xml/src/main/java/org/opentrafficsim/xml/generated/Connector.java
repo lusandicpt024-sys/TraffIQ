@@ -41,7 +41,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "")
 @XmlRootElement(name = "Connector")
-@SuppressWarnings("all") public class Connector
+public class Connector
     implements Serializable
 {
 

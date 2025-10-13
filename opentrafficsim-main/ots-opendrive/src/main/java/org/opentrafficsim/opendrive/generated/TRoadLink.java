@@ -39,7 +39,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "successor",
     "gAdditionalData"
 })
-@SuppressWarnings("all") public class TRoadLink
+public class TRoadLink
     extends OpenDriveElement
 {
 

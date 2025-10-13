@@ -27,7 +27,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "CseShoulder")
-@SuppressWarnings("all") public class CseShoulder
+public class CseShoulder
     extends CrossSectionElement
     implements Serializable
 {

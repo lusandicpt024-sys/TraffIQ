@@ -40,7 +40,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "line",
     "gAdditionalData"
 })
-@SuppressWarnings("all") public class TRoadLanesLaneSectionLcrLaneRoadMarkType
+public class TRoadLanesLaneSectionLcrLaneRoadMarkType
     extends OpenDriveElement
 {
 

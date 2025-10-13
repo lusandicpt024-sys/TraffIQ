@@ -186,7 +186,7 @@ import org.opentrafficsim.xml.bindings.types.StripeLateralSyncType;
     "trafficLightSensor"
 })
 @XmlRootElement(name = "Link")
-@SuppressWarnings("all") public class Link
+public class Link
     implements Serializable
 {
 

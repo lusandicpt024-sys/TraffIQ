@@ -50,7 +50,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
     "fraction",
     "integer"
 })
-@SuppressWarnings("all") public class CorrelationParameterType
+public class CorrelationParameterType
     implements Serializable
 {
 

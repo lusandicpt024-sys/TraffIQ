@@ -30,7 +30,7 @@ import org.opentrafficsim.xml.bindings.types.FrequencyType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "ParameterTypeFrequency")
-@SuppressWarnings("all") public class ParameterTypeFrequency
+public class ParameterTypeFrequency
     extends ParameterType
     implements Serializable
 {

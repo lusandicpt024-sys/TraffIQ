@@ -24,7 +24,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_unitMass")
 @XmlEnum
-@SuppressWarnings("all") public enum EUnitMass {
+public enum EUnitMass {
 
     @XmlEnumValue("kg")
     KG("kg"),

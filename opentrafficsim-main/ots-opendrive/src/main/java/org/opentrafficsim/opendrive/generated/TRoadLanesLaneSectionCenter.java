@@ -37,7 +37,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "lane",
     "gAdditionalData"
 })
-@SuppressWarnings("all") public class TRoadLanesLaneSectionCenter
+public class TRoadLanesLaneSectionCenter
     extends OpenDriveElement
 {
 

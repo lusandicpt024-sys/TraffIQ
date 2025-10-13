@@ -29,7 +29,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_roadMarkColor")
 @XmlEnum
-@SuppressWarnings("all") public enum ERoadMarkColor {
+public enum ERoadMarkColor {
 
 
     /**

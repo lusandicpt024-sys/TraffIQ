@@ -24,7 +24,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_paramPoly3_pRange")
 @XmlEnum
-@SuppressWarnings("all") public enum EParamPoly3PRange {
+public enum EParamPoly3PRange {
 
     @XmlEnumValue("arcLength")
     ARC_LENGTH("arcLength"),

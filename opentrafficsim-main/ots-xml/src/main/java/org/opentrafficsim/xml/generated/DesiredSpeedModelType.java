@@ -38,7 +38,7 @@ import org.opentrafficsim.xml.bindings.types.ClassType;
     "socio",
     "clazz"
 })
-@SuppressWarnings("all") public class DesiredSpeedModelType
+public class DesiredSpeedModelType
     implements Serializable
 {
 

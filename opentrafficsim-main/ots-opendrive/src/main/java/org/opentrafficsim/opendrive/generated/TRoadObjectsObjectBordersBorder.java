@@ -44,7 +44,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "cornerReference",
     "gAdditionalData"
 })
-@SuppressWarnings("all") public class TRoadObjectsObjectBordersBorder
+public class TRoadObjectsObjectBordersBorder
     extends OpenDriveElement
 {
 

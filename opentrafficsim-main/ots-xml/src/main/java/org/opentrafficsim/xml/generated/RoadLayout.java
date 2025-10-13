@@ -33,7 +33,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "")
 @XmlRootElement(name = "RoadLayout")
-@SuppressWarnings("all") public class RoadLayout
+public class RoadLayout
     extends BasicRoadLayout
     implements Serializable
 {

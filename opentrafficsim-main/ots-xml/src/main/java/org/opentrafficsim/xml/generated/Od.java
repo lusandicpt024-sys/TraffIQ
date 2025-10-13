@@ -69,7 +69,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
     "randomStream"
 })
 @XmlRootElement(name = "Od")
-@SuppressWarnings("all") public class Od
+public class Od
     implements Serializable
 {
 

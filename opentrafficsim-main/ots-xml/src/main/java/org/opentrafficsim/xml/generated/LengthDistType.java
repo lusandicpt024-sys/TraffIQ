@@ -34,7 +34,7 @@ import org.opentrafficsim.xml.bindings.types.LengthUnitType;
 @XmlSeeAlso({
     org.opentrafficsim.xml.generated.ModelType.ModelParameters.LengthDist.class
 })
-@SuppressWarnings("all") public class LengthDistType
+public class LengthDistType
     extends ConstantDistType
     implements Serializable
 {

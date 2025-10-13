@@ -35,7 +35,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "model"
 })
 @XmlRootElement(name = "Models")
-@SuppressWarnings("all") public class Models
+public class Models
     implements Serializable
 {
 

@@ -63,7 +63,7 @@ import jakarta.xml.bind.annotation.XmlType;
     TRoadLanesLaneSectionLeftLane.class,
     TRoadLanesLaneSectionRightLane.class
 })
-@SuppressWarnings("all") public class TRoadLanesLaneSectionLrLane
+public class TRoadLanesLaneSectionLrLane
     extends OpenDriveElement
 {
 

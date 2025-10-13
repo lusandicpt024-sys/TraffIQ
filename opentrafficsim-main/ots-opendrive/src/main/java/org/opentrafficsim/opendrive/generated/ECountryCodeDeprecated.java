@@ -31,7 +31,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_countryCode_deprecated")
 @XmlEnum
-@SuppressWarnings("all") public enum ECountryCodeDeprecated {
+public enum ECountryCodeDeprecated {
 
     @XmlEnumValue("OpenDRIVE")
     OPEN_DRIVE("OpenDRIVE"),

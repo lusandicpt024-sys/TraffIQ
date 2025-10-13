@@ -40,7 +40,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "segment",
     "gAdditionalData"
 })
-@SuppressWarnings("all") public class TStationPlatform
+public class TStationPlatform
     extends OpenDriveElement
 {
 

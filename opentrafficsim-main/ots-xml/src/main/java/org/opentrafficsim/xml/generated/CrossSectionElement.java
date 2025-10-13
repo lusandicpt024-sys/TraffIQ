@@ -73,7 +73,7 @@ import org.opentrafficsim.xml.bindings.PositiveLengthAdapter;
     CseLane.class,
     CseShoulder.class
 })
-@SuppressWarnings("all") public class CrossSectionElement implements Serializable
+public class CrossSectionElement implements Serializable
 {
 
     private static final long serialVersionUID = 10102L;

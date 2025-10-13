@@ -35,7 +35,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "gtuType"
 })
 @XmlRootElement(name = "GtuTypes")
-@SuppressWarnings("all") public class GtuTypes implements Serializable
+public class GtuTypes implements Serializable
 {
 
     private static final long serialVersionUID = 10102L;

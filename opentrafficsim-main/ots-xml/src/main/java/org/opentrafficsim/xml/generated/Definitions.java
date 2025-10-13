@@ -45,7 +45,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "includeAndGtuTypesAndGtuTemplates"
 })
 @XmlRootElement(name = "Definitions")
-@SuppressWarnings("all") public class Definitions
+public class Definitions
     implements Serializable
 {
 

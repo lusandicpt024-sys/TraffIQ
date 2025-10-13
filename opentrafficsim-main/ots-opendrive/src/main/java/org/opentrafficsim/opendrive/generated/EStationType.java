@@ -25,7 +25,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_station_type")
 @XmlEnum
-@SuppressWarnings("all") public enum EStationType {
+public enum EStationType {
 
     @XmlEnumValue("small")
     SMALL("small"),

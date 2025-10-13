@@ -35,7 +35,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "laneType"
 })
 @XmlRootElement(name = "LaneTypes")
-@SuppressWarnings("all") public class LaneTypes implements Serializable
+public class LaneTypes implements Serializable
 {
 
     private static final long serialVersionUID = 10102L;

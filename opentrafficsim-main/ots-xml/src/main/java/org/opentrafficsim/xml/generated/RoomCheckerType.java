@@ -42,7 +42,7 @@ import org.opentrafficsim.xml.bindings.types.DurationType;
     "cfBa",
     "ttc"
 })
-@SuppressWarnings("all") public class RoomCheckerType
+public class RoomCheckerType
     implements Serializable
 {
 

@@ -26,7 +26,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_bridgeType")
 @XmlEnum
-@SuppressWarnings("all") public enum EBridgeType {
+public enum EBridgeType {
 
     @XmlEnumValue("concrete")
     CONCRETE("concrete"),

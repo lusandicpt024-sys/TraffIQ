@@ -51,7 +51,7 @@ import org.opentrafficsim.xml.bindings.types.LengthType;
     "numSegments",
     "deviationAndAngle"
 })
-@SuppressWarnings("all") public class FlattenerType
+public class FlattenerType
     implements Serializable
 {
 

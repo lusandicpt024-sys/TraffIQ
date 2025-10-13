@@ -48,7 +48,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_objectType")
 @XmlEnum
-@SuppressWarnings("all") public enum EObjectType {
+public enum EObjectType {
 
 
     /**

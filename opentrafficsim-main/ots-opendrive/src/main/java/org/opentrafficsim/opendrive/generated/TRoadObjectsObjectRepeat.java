@@ -44,7 +44,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "t_road_objects_object_repeat")
-@SuppressWarnings("all") public class TRoadObjectsObjectRepeat
+public class TRoadObjectsObjectRepeat
     extends OpenDriveElement
 {
 

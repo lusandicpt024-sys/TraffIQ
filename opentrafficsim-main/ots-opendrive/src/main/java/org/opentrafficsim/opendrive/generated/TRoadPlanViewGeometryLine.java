@@ -29,7 +29,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "t_road_planView_geometry_line")
-@SuppressWarnings("all") public class TRoadPlanViewGeometryLine
+public class TRoadPlanViewGeometryLine
     extends OpenDriveElement
 {
 

@@ -42,7 +42,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "junctionReference",
     "gAdditionalData"
 })
-@SuppressWarnings("all") public class TJunctionGroup
+public class TJunctionGroup
     extends OpenDriveElement
 {
 

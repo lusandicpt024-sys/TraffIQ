@@ -24,7 +24,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_contactPoint")
 @XmlEnum
-@SuppressWarnings("all") public enum EContactPoint {
+public enum EContactPoint {
 
     @XmlEnumValue("start")
     START("start"),

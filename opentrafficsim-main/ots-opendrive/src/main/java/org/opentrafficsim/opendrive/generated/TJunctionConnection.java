@@ -45,7 +45,7 @@ import org.opentrafficsim.opendrive.bindings.ContactPointAdapter;
     "successor",
     "laneLink"
 })
-@SuppressWarnings("all") public class TJunctionConnection
+public class TJunctionConnection
     extends OpenDriveElement
 {
 

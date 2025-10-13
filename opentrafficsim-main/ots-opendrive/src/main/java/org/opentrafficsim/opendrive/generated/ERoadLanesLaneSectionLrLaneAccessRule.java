@@ -24,7 +24,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_road_lanes_laneSection_lr_lane_access_rule")
 @XmlEnum
-@SuppressWarnings("all") public enum ERoadLanesLaneSectionLrLaneAccessRule {
+public enum ERoadLanesLaneSectionLrLaneAccessRule {
 
     @XmlEnumValue("allow")
     ALLOW("allow"),

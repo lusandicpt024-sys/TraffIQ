@@ -39,7 +39,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "shape",
     "gAdditionalData"
 })
-@SuppressWarnings("all") public class TRoadLateralProfile
+public class TRoadLateralProfile
     extends OpenDriveElement
 {
 

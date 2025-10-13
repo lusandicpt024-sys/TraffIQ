@@ -45,7 +45,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "validity",
     "gAdditionalData"
 })
-@SuppressWarnings("all") public class TRoadObjectsObjectReference
+public class TRoadObjectsObjectReference
     extends OpenDriveElement
 {
 

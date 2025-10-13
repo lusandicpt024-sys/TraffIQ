@@ -27,7 +27,7 @@ import jakarta.xml.bind.annotation.XmlType;
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "")
 @XmlRootElement(name = "GtuType")
-@SuppressWarnings("all") public class GtuType
+public class GtuType
     extends HierarchicalType
     implements Serializable
 {

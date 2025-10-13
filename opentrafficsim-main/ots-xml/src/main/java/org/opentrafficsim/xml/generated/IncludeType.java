@@ -52,7 +52,7 @@ import org.w3c.dom.Element;
 @XmlType(name = "includeType", namespace = "http://www.w3.org/2001/XInclude", propOrder = {
     "content"
 })
-@SuppressWarnings("all") public class IncludeType implements Serializable
+public class IncludeType implements Serializable
 {
 
     private static final long serialVersionUID = 10102L;

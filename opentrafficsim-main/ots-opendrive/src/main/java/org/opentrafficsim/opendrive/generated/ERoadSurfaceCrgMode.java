@@ -26,7 +26,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_road_surface_CRG_mode")
 @XmlEnum
-@SuppressWarnings("all") public enum ERoadSurfaceCrgMode {
+public enum ERoadSurfaceCrgMode {
 
     @XmlEnumValue("attached")
     ATTACHED("attached"),

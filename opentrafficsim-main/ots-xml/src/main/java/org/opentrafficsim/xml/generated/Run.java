@@ -50,7 +50,7 @@ import org.opentrafficsim.xml.bindings.types.TimeType;
     "randomStreams"
 })
 @XmlRootElement(name = "Run")
-@SuppressWarnings("all") public class Run
+public class Run
     implements Serializable
 {
 

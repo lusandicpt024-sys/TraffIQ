@@ -86,7 +86,7 @@ import org.opentrafficsim.xml.bindings.types.LengthType;
     "shoulder",
     "noTrafficLane"
 })
-@SuppressWarnings("all") public class DefaultAnimationType
+public class DefaultAnimationType
     implements Serializable
 {
 

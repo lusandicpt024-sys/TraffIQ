@@ -31,7 +31,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "t_road_type_speed")
-@SuppressWarnings("all") public class TRoadTypeSpeed
+public class TRoadTypeSpeed
     extends OpenDriveElement
 {
 

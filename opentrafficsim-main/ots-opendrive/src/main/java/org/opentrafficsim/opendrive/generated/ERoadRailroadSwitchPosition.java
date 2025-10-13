@@ -25,7 +25,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_road_railroad_switch_position")
 @XmlEnum
-@SuppressWarnings("all") public enum ERoadRailroadSwitchPosition {
+public enum ERoadRailroadSwitchPosition {
 
     @XmlEnumValue("dynamic")
     DYNAMIC("dynamic"),

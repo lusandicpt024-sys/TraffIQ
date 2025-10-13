@@ -34,7 +34,7 @@ import org.opentrafficsim.xml.bindings.types.FrequencyUnitType;
 @XmlSeeAlso({
     org.opentrafficsim.xml.generated.ModelType.ModelParameters.FrequencyDist.class
 })
-@SuppressWarnings("all") public class FrequencyDistType
+public class FrequencyDistType
     extends ConstantDistType
     implements Serializable
 {

@@ -24,7 +24,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_tunnelType")
 @XmlEnum
-@SuppressWarnings("all") public enum ETunnelType {
+public enum ETunnelType {
 
     @XmlEnumValue("standard")
     STANDARD("standard"),

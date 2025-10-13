@@ -31,7 +31,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "t_road_objects_object_parkingSpace")
-@SuppressWarnings("all") public class TRoadObjectsObjectParkingSpace
+public class TRoadObjectsObjectParkingSpace
     extends OpenDriveElement
 {
 

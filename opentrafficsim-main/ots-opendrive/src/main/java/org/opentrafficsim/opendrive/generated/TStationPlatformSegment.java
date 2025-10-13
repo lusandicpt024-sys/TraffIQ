@@ -33,7 +33,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "t_station_platform_segment")
-@SuppressWarnings("all") public class TStationPlatformSegment
+public class TStationPlatformSegment
     extends OpenDriveElement
 {
 

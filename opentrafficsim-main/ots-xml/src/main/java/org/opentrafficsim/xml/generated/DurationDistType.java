@@ -34,7 +34,7 @@ import org.opentrafficsim.xml.bindings.types.DurationUnitType;
 @XmlSeeAlso({
     org.opentrafficsim.xml.generated.ModelType.ModelParameters.DurationDist.class
 })
-@SuppressWarnings("all") public class DurationDistType
+public class DurationDistType
     extends ConstantDistType
     implements Serializable
 {

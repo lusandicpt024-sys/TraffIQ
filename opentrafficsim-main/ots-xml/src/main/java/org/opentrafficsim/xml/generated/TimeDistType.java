@@ -27,7 +27,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "TimeDistType")
-@SuppressWarnings("all") public class TimeDistType
+public class TimeDistType
     extends ConstantDistType
     implements Serializable
 {

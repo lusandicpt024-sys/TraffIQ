@@ -34,7 +34,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "t_road_lanes_laneSection_lcr_lane_roadMark_explicit_line")
-@SuppressWarnings("all") public class TRoadLanesLaneSectionLcrLaneRoadMarkExplicitLine
+public class TRoadLanesLaneSectionLcrLaneRoadMarkExplicitLine
     extends OpenDriveElement
 {
 

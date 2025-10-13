@@ -73,7 +73,7 @@ import org.opentrafficsim.xml.bindings.types.StripeLateralSyncType;
     "definedStripe",
     "custom"
 })
-@SuppressWarnings("all") public class CseStripe implements Serializable
+public class CseStripe implements Serializable
 {
 
     private static final long serialVersionUID = 10102L;

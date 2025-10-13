@@ -46,7 +46,7 @@ import org.opentrafficsim.xml.bindings.types.StripeLateralSyncType;
     "dashOffset"
 })
 @XmlRootElement(name = "StripeType")
-@SuppressWarnings("all") public class StripeType
+public class StripeType
     implements Serializable
 {
 

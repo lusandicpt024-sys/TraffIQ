@@ -124,7 +124,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
     "arrivals"
 })
 @XmlRootElement(name = "InjectionGenerator")
-@SuppressWarnings("all") public class InjectionGenerator
+public class InjectionGenerator
     implements Serializable
 {
 

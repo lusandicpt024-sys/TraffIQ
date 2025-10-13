@@ -118,7 +118,7 @@ import org.opentrafficsim.xml.bindings.types.LongType;
 @XmlSeeAlso({
     org.opentrafficsim.xml.generated.ModelType.ModelParameters.IntegerDist.class
 })
-@SuppressWarnings("all") public class DiscreteDistType implements Serializable
+public class DiscreteDistType implements Serializable
 {
 
     private static final long serialVersionUID = 10102L;

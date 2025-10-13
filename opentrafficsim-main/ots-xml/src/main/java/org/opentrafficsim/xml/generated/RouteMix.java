@@ -54,7 +54,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
     "randomStream"
 })
 @XmlRootElement(name = "RouteMix")
-@SuppressWarnings("all") public class RouteMix
+public class RouteMix
     implements Serializable
 {
 

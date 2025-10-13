@@ -35,7 +35,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "detectorType"
 })
 @XmlRootElement(name = "DetectorTypes")
-@SuppressWarnings("all") public class DetectorTypes implements Serializable
+public class DetectorTypes implements Serializable
 {
 
     private static final long serialVersionUID = 10102L;

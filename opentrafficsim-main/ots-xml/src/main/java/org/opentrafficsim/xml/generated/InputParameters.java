@@ -166,7 +166,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
 @XmlType(name = "InputParameters", propOrder = {
     "durationOrLengthOrSpeed"
 })
-@SuppressWarnings("all") public class InputParameters
+public class InputParameters
     implements Serializable
 {
 

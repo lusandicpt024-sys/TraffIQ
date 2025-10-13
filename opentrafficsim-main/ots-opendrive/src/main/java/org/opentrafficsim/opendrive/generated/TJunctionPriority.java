@@ -31,7 +31,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "t_junction_priority")
-@SuppressWarnings("all") public class TJunctionPriority
+public class TJunctionPriority
     extends OpenDriveElement
 {
 

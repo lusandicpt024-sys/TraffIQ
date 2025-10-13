@@ -37,7 +37,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "geometry",
     "gAdditionalData"
 })
-@SuppressWarnings("all") public class TRoadPlanView
+public class TRoadPlanView
     extends OpenDriveElement
 {
 

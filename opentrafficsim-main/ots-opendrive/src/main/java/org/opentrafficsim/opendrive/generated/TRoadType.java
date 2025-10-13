@@ -41,7 +41,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "speed",
     "gAdditionalData"
 })
-@SuppressWarnings("all") public class TRoadType
+public class TRoadType
     extends OpenDriveElement
 {
 

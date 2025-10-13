@@ -37,7 +37,7 @@ import org.opentrafficsim.opendrive.bindings.RoadLinkTypeAdapter;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "t_road_link_predecessorSuccessor")
-@SuppressWarnings("all") public class TRoadLinkPredecessorSuccessor
+public class TRoadLinkPredecessorSuccessor
     extends OpenDriveElement
 {
 

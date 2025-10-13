@@ -52,7 +52,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "cornerLocal",
     "gAdditionalData"
 })
-@SuppressWarnings("all") public class TRoadObjectsObjectOutlinesOutline
+public class TRoadObjectsObjectOutlinesOutline
     extends OpenDriveElement
 {
 

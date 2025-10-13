@@ -40,7 +40,7 @@ import jakarta.xml.bind.annotation.XmlType;
 @XmlType(name = "t_header_Offset", propOrder = {
     "gAdditionalData"
 })
-@SuppressWarnings("all") public class THeaderOffset
+public class THeaderOffset
     extends OpenDriveElement
 {
 

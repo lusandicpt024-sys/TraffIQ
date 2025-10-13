@@ -145,7 +145,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
     "odOptionsItem"
 })
 @XmlRootElement(name = "OdOptions")
-@SuppressWarnings("all") public class OdOptions
+public class OdOptions
     implements Serializable
 {
 

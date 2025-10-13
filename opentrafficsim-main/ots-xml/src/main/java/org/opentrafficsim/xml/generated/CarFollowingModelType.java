@@ -33,7 +33,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "idm",
     "idmPlus"
 })
-@SuppressWarnings("all") public class CarFollowingModelType
+public class CarFollowingModelType
     implements Serializable
 {
 

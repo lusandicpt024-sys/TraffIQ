@@ -51,7 +51,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
     ParameterTypeFloat.class,
     ParameterTypeLong.class
 })
-@SuppressWarnings("all") public class ParameterType implements Serializable
+public class ParameterType implements Serializable
 {
 
     private static final long serialVersionUID = 10102L;

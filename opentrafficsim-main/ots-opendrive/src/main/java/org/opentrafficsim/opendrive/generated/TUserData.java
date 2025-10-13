@@ -39,7 +39,7 @@ import org.w3c.dom.Element;
 @XmlType(name = "t_userData", propOrder = {
     "any"
 })
-@SuppressWarnings("all") public class TUserData {
+public class TUserData {
 
     @XmlAnyElement
     protected List<Element> any;

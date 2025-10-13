@@ -41,7 +41,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
 @XmlType(name = "CategoryType", propOrder = {
     "lane"
 })
-@SuppressWarnings("all") public class CategoryType
+public class CategoryType
     implements Serializable
 {
 

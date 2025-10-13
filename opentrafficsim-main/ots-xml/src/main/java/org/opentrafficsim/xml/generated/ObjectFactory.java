@@ -29,7 +29,7 @@ import org.opentrafficsim.xml.bindings.types.LinearDensityType;
  * 
  */
 @XmlRegistry
-@SuppressWarnings("all") public class ObjectFactory {
+public class ObjectFactory {
 
     private static final QName _Include_QNAME = new QName("http://www.w3.org/2001/XInclude", "include");
     private static final QName _Fallback_QNAME = new QName("http://www.w3.org/2001/XInclude", "fallback");

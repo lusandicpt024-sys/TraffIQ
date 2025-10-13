@@ -45,7 +45,7 @@ import org.opentrafficsim.xml.bindings.types.TimeType;
 @XmlType(name = "GlobalTimeType", propOrder = {
     "time"
 })
-@SuppressWarnings("all") public class GlobalTimeType
+public class GlobalTimeType
     implements Serializable
 {
 

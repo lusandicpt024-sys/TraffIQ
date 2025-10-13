@@ -36,7 +36,7 @@ import org.opentrafficsim.xml.bindings.types.ClassType;
     "idm",
     "clazz"
 })
-@SuppressWarnings("all") public class DesiredHeadwayModelType
+public class DesiredHeadwayModelType
     implements Serializable
 {
 

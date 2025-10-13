@@ -33,7 +33,7 @@ import org.opentrafficsim.xml.bindings.StringAdapter;
 @XmlType(name = "TrafCodCoordinatesType", propOrder = {
     "value"
 })
-@SuppressWarnings("all") public class TrafCodCoordinatesType
+public class TrafCodCoordinatesType
     implements Serializable
 {
 

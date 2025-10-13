@@ -34,7 +34,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "t_road_elevationProfile_elevation")
-@SuppressWarnings("all") public class TRoadElevationProfileElevation
+public class TRoadElevationProfileElevation
     extends OpenDriveElement
 {
 

@@ -37,7 +37,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "outline",
     "gAdditionalData"
 })
-@SuppressWarnings("all") public class TRoadObjectsObjectOutlines
+public class TRoadObjectsObjectOutlines
     extends OpenDriveElement
 {
 

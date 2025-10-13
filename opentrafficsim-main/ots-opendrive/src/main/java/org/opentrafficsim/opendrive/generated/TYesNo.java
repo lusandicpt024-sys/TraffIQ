@@ -24,7 +24,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "t_yesNo")
 @XmlEnum
-@SuppressWarnings("all") public enum TYesNo {
+public enum TYesNo {
 
     @XmlEnumValue("yes")
     YES("yes"),

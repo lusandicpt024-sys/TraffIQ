@@ -39,7 +39,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
 @XmlType(name = "CseLane", propOrder = {
     "speedLimit"
 })
-@SuppressWarnings("all") public class CseLane
+public class CseLane
     extends CrossSectionElement
     implements Serializable
 {

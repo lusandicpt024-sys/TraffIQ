@@ -34,7 +34,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "t_junction_controller")
-@SuppressWarnings("all") public class TJunctionController
+public class TJunctionController
     extends OpenDriveElement
 {
 

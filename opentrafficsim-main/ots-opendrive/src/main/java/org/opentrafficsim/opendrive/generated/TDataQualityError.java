@@ -33,7 +33,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "t_dataQuality_Error")
-@SuppressWarnings("all") public class TDataQualityError {
+public class TDataQualityError {
 
     /**
      * Absolute error of the road data in x/y direction

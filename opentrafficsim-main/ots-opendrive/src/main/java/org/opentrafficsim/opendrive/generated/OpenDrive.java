@@ -47,7 +47,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "gAdditionalData"
 })
 @XmlRootElement(name = "OpenDRIVE")
-@SuppressWarnings("all") public class OpenDrive {
+public class OpenDrive {
 
     @XmlElement(required = true)
     protected THeader header;

@@ -44,7 +44,7 @@ import org.w3c.dom.Element;
 @XmlType(name = "fallbackType", namespace = "http://www.w3.org/2001/XInclude", propOrder = {
     "content"
 })
-@SuppressWarnings("all") public class FallbackType
+public class FallbackType
     implements Serializable
 {
 

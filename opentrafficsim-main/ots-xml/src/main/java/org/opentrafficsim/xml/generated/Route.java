@@ -41,7 +41,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
     "node"
 })
 @XmlRootElement(name = "Route")
-@SuppressWarnings("all") public class Route
+public class Route
     implements Serializable
 {
 

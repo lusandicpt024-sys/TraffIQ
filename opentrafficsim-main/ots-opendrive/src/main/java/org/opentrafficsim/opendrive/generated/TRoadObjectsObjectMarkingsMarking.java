@@ -47,7 +47,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "cornerReference",
     "gAdditionalData"
 })
-@SuppressWarnings("all") public class TRoadObjectsObjectMarkingsMarking
+public class TRoadObjectsObjectMarkingsMarking
     extends OpenDriveElement
 {
 

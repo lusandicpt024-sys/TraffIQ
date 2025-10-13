@@ -34,7 +34,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "t_junction_surface_CRG")
-@SuppressWarnings("all") public class TJunctionSurfaceCrg
+public class TJunctionSurfaceCrg
     extends OpenDriveElement
 {
 

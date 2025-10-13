@@ -31,7 +31,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "ModelIdReferralType")
-@SuppressWarnings("all") public class ModelIdReferralType
+public class ModelIdReferralType
     implements Serializable
 {
 

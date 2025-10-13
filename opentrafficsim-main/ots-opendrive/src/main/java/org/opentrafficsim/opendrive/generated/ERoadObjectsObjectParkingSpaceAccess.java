@@ -30,7 +30,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_road_objects_object_parkingSpace_access")
 @XmlEnum
-@SuppressWarnings("all") public enum ERoadObjectsObjectParkingSpaceAccess {
+public enum ERoadObjectsObjectParkingSpaceAccess {
 
     @XmlEnumValue("all")
     ALL("all"),

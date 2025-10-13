@@ -67,7 +67,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "positionInertial",
     "gAdditionalData"
 })
-@SuppressWarnings("all") public class TRoadSignalsSignal
+public class TRoadSignalsSignal
     extends OpenDriveElement
 {
 

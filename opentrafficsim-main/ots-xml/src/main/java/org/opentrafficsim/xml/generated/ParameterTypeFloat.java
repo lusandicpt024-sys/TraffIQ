@@ -30,7 +30,7 @@ import org.opentrafficsim.xml.bindings.types.DoubleType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "ParameterTypeFloat")
-@SuppressWarnings("all") public class ParameterTypeFloat
+public class ParameterTypeFloat
     extends ParameterType
     implements Serializable
 {

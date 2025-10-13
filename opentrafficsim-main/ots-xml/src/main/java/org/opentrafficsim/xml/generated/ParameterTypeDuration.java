@@ -30,7 +30,7 @@ import org.opentrafficsim.xml.bindings.types.DurationType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "ParameterTypeDuration")
-@SuppressWarnings("all") public class ParameterTypeDuration
+public class ParameterTypeDuration
     extends ParameterType
     implements Serializable
 {

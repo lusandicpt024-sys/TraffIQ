@@ -40,7 +40,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "")
 @XmlRootElement(name = "Sink")
-@SuppressWarnings("all") public class Sink
+public class Sink
     implements Serializable
 {
 

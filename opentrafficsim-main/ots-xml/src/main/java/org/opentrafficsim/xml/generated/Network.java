@@ -67,7 +67,7 @@ import org.opentrafficsim.xml.bindings.types.LengthType;
     "include"
 })
 @XmlRootElement(name = "Network")
-@SuppressWarnings("all") public class Network
+public class Network
     implements Serializable
 {
 

@@ -31,7 +31,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "t_road_planView_geometry_spiral")
-@SuppressWarnings("all") public class TRoadPlanViewGeometrySpiral
+public class TRoadPlanViewGeometrySpiral
     extends OpenDriveElement
 {
 

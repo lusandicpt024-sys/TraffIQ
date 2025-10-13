@@ -79,7 +79,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
 @XmlType(name = "LinkAnimationType", propOrder = {
     "stripeOrLaneOrShoulder"
 })
-@SuppressWarnings("all") public class LinkAnimationType
+public class LinkAnimationType
     extends ConnectorAnimationType
     implements Serializable
 {

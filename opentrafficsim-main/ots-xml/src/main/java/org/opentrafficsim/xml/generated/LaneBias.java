@@ -54,7 +54,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
     "fromRight"
 })
 @XmlRootElement(name = "LaneBias")
-@SuppressWarnings("all") public class LaneBias
+public class LaneBias
     implements Serializable
 {
 

@@ -25,7 +25,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "EmptyType")
-@SuppressWarnings("all") public class EmptyType
+public class EmptyType
     implements Serializable
 {
 

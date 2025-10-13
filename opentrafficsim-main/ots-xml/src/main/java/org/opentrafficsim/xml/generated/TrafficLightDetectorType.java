@@ -40,7 +40,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "TrafficLightDetectorType")
-@SuppressWarnings("all") public class TrafficLightDetectorType
+public class TrafficLightDetectorType
     implements Serializable
 {
 

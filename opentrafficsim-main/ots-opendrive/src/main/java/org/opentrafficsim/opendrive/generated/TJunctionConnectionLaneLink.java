@@ -32,7 +32,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "t_junction_connection_laneLink")
-@SuppressWarnings("all") public class TJunctionConnectionLaneLink
+public class TJunctionConnectionLaneLink
     extends OpenDriveElement
 {
 

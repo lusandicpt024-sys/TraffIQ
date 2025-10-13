@@ -52,7 +52,7 @@ import org.opentrafficsim.opendrive.bindings.LengthAdapter;
     "paramPoly3",
     "gAdditionalData"
 })
-@SuppressWarnings("all") public class TRoadPlanViewGeometry
+public class TRoadPlanViewGeometry
     extends OpenDriveElement
 {
 

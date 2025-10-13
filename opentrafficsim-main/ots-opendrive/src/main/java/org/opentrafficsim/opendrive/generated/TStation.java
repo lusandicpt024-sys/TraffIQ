@@ -41,7 +41,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "platform",
     "gAdditionalData"
 })
-@SuppressWarnings("all") public class TStation
+public class TStation
     extends OpenDriveElement
 {
 

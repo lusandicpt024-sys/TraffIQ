@@ -35,7 +35,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "laneBias"
 })
 @XmlRootElement(name = "LaneBiases")
-@SuppressWarnings("all") public class LaneBiases implements Serializable
+public class LaneBiases implements Serializable
 {
 
     private static final long serialVersionUID = 10102L;

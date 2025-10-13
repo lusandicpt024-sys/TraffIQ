@@ -66,7 +66,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
     org.opentrafficsim.xml.generated.Control.FixedTime.class,
     ResponsiveControlType.class
 })
-@SuppressWarnings("all") public class ControlType
+public class ControlType
     implements Serializable
 {
 

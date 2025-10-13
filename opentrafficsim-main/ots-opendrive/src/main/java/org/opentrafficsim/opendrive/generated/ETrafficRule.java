@@ -23,7 +23,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_trafficRule")
 @XmlEnum
-@SuppressWarnings("all") public enum ETrafficRule {
+public enum ETrafficRule {
 
     RHT,
     LHT;

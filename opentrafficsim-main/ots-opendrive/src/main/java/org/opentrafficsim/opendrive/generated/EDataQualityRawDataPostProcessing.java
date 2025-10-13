@@ -26,7 +26,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_dataQuality_RawData_PostProcessing")
 @XmlEnum
-@SuppressWarnings("all") public enum EDataQualityRawDataPostProcessing {
+public enum EDataQualityRawDataPostProcessing {
 
     @XmlEnumValue("raw")
     RAW("raw"),

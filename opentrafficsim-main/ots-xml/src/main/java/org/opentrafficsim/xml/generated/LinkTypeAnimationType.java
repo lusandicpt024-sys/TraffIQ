@@ -33,7 +33,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "LinkTypeAnimationType")
-@SuppressWarnings("all") public class LinkTypeAnimationType
+public class LinkTypeAnimationType
     implements Serializable
 {
 

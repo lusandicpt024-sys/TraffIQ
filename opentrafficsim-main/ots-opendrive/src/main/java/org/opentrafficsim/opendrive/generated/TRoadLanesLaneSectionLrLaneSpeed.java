@@ -35,7 +35,7 @@ import org.opentrafficsim.opendrive.bindings.SpeedUnitAdapter;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "t_road_lanes_laneSection_lr_lane_speed")
-@SuppressWarnings("all") public class TRoadLanesLaneSectionLrLaneSpeed
+public class TRoadLanesLaneSectionLrLaneSpeed
     extends OpenDriveElement
 {
 

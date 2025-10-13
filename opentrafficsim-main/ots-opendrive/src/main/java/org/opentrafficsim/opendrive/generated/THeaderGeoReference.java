@@ -40,7 +40,7 @@ import jakarta.xml.bind.annotation.XmlType;
 @XmlType(name = "t_header_GeoReference", propOrder = {
     "content"
 })
-@SuppressWarnings("all") public class THeaderGeoReference {
+public class THeaderGeoReference {
 
     /**
      * Spatial reference systems are standardized by the European Petroleum Survey Group Geodesy (EPSG) and are defined by parameters describing the geodetic datum. A geodetic datum is a coordinate reference system for a collection of positions that are relative to an ellipsoid model of the earth. 

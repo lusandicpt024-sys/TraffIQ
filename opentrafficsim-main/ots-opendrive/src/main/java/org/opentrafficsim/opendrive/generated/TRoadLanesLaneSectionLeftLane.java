@@ -32,7 +32,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "t_road_lanes_laneSection_left_lane")
-@SuppressWarnings("all") public class TRoadLanesLaneSectionLeftLane
+public class TRoadLanesLaneSectionLeftLane
     extends TRoadLanesLaneSectionLrLane
 {
 

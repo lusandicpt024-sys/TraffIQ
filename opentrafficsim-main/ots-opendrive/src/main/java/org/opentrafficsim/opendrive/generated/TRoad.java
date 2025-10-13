@@ -67,7 +67,7 @@ import org.opentrafficsim.opendrive.bindings.LengthAdapter;
     "railroad",
     "gAdditionalData"
 })
-@SuppressWarnings("all") public class TRoad
+public class TRoad
     extends OpenDriveElement
 {
 

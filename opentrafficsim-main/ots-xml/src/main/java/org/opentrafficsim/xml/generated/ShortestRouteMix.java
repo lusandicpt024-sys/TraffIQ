@@ -54,7 +54,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
     "randomStream"
 })
 @XmlRootElement(name = "ShortestRouteMix")
-@SuppressWarnings("all") public class ShortestRouteMix
+public class ShortestRouteMix
     implements Serializable
 {
 

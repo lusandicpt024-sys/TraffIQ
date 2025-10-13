@@ -24,7 +24,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_borderType")
 @XmlEnum
-@SuppressWarnings("all") public enum EBorderType {
+public enum EBorderType {
 
     @XmlEnumValue("concrete")
     CONCRETE("concrete"),

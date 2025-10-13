@@ -43,7 +43,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "control",
     "gAdditionalData"
 })
-@SuppressWarnings("all") public class TController
+public class TController
     extends OpenDriveElement
 {
 

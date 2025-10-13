@@ -80,7 +80,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
 @XmlType(name = "RoadLayoutAnimationType", propOrder = {
     "stripeOrLaneOrShoulder"
 })
-@SuppressWarnings("all") public class RoadLayoutAnimationType
+public class RoadLayoutAnimationType
     implements Serializable
 {
 

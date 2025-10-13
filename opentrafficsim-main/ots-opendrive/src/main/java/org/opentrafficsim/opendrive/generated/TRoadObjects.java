@@ -43,7 +43,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "bridge",
     "gAdditionalData"
 })
-@SuppressWarnings("all") public class TRoadObjects
+public class TRoadObjects
     extends OpenDriveElement
 {
 

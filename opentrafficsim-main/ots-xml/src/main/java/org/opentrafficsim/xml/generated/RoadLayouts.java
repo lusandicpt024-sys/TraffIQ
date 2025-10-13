@@ -35,7 +35,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "roadLayout"
 })
 @XmlRootElement(name = "RoadLayouts")
-@SuppressWarnings("all") public class RoadLayouts implements Serializable
+public class RoadLayouts implements Serializable
 {
 
     private static final long serialVersionUID = 10102L;

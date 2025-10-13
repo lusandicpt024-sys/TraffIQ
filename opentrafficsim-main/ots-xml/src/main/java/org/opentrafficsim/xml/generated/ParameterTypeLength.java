@@ -30,7 +30,7 @@ import org.opentrafficsim.xml.bindings.types.LengthType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "ParameterTypeLength")
-@SuppressWarnings("all") public class ParameterTypeLength
+public class ParameterTypeLength
     extends ParameterType
     implements Serializable
 {

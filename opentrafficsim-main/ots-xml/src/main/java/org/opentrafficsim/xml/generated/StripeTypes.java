@@ -35,7 +35,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "stripeType"
 })
 @XmlRootElement(name = "StripeTypes")
-@SuppressWarnings("all") public class StripeTypes implements Serializable
+public class StripeTypes implements Serializable
 {
 
     private static final long serialVersionUID = 10102L;

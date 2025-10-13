@@ -40,7 +40,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "t_road_surface_CRG")
-@SuppressWarnings("all") public class TRoadSurfaceCrg
+public class TRoadSurfaceCrg
     extends OpenDriveElement
 {
 

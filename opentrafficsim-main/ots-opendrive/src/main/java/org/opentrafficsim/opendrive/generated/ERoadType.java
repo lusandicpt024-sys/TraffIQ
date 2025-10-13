@@ -35,7 +35,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_roadType")
 @XmlEnum
-@SuppressWarnings("all") public enum ERoadType {
+public enum ERoadType {
 
     @XmlEnumValue("unknown")
     UNKNOWN("unknown"),

@@ -51,7 +51,7 @@ import org.opentrafficsim.xml.bindings.types.DoubleType;
     "randomStream"
 })
 @XmlRootElement(name = "GtuTemplateMix")
-@SuppressWarnings("all") public class GtuTemplateMix
+public class GtuTemplateMix
     implements Serializable
 {
 

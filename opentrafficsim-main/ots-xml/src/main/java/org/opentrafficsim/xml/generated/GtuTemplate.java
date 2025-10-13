@@ -48,7 +48,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
     "maxDecelerationDist"
 })
 @XmlRootElement(name = "GtuTemplate")
-@SuppressWarnings("all") public class GtuTemplate
+public class GtuTemplate
     implements Serializable
 {
 

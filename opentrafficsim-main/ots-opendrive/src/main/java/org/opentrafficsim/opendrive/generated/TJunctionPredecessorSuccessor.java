@@ -33,7 +33,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "t_junction_predecessorSuccessor")
-@SuppressWarnings("all") public class TJunctionPredecessorSuccessor
+public class TJunctionPredecessorSuccessor
     extends OpenDriveElement
 {
 

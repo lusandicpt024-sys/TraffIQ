@@ -43,7 +43,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "partner",
     "gAdditionalData"
 })
-@SuppressWarnings("all") public class TRoadRailroadSwitch
+public class TRoadRailroadSwitch
     extends OpenDriveElement
 {
 

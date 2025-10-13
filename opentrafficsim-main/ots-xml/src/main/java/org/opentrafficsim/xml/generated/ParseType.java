@@ -24,7 +24,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "parseType", namespace = "http://www.w3.org/2001/XInclude")
 @XmlEnum
-@SuppressWarnings("all") public enum ParseType {
+public enum ParseType {
 
     @XmlEnumValue("xml")
     XML("xml"),

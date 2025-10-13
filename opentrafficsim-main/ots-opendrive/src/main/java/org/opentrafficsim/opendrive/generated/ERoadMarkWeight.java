@@ -24,7 +24,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_roadMarkWeight")
 @XmlEnum
-@SuppressWarnings("all") public enum ERoadMarkWeight {
+public enum ERoadMarkWeight {
 
     @XmlEnumValue("standard")
     STANDARD("standard"),

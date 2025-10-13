@@ -29,7 +29,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "t_road_lanes_laneSection_lcr_lane_link_predecessorSuccessor")
-@SuppressWarnings("all") public class TRoadLanesLaneSectionLcrLaneLinkPredecessorSuccessor
+public class TRoadLanesLaneSectionLcrLaneLinkPredecessorSuccessor
     extends OpenDriveElement
 {
 

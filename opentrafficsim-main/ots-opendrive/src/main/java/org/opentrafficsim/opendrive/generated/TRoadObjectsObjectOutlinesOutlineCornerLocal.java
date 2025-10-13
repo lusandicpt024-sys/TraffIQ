@@ -36,7 +36,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "t_road_objects_object_outlines_outline_cornerLocal")
-@SuppressWarnings("all") public class TRoadObjectsObjectOutlinesOutlineCornerLocal
+public class TRoadObjectsObjectOutlinesOutlineCornerLocal
     extends OpenDriveElement
 {
 

@@ -33,7 +33,7 @@ import org.opentrafficsim.xml.bindings.types.DurationType;
 @XmlType(name = "LevelTimeType", propOrder = {
     "value"
 })
-@SuppressWarnings("all") public class LevelTimeType
+public class LevelTimeType
     implements Serializable
 {
 

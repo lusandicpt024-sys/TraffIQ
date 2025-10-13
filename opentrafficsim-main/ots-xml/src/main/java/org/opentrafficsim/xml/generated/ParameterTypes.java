@@ -49,7 +49,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "durationOrLengthOrSpeed"
 })
 @XmlRootElement(name = "ParameterTypes")
-@SuppressWarnings("all") public class ParameterTypes implements Serializable
+public class ParameterTypes implements Serializable
 {
 
     private static final long serialVersionUID = 10102L;

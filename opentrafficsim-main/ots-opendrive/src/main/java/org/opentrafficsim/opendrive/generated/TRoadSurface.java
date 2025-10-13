@@ -37,7 +37,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "crg",
     "gAdditionalData"
 })
-@SuppressWarnings("all") public class TRoadSurface
+public class TRoadSurface
     extends OpenDriveElement
 {
 

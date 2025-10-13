@@ -24,7 +24,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_junction_type")
 @XmlEnum
-@SuppressWarnings("all") public enum EJunctionType {
+public enum EJunctionType {
 
     @XmlEnumValue("default")
     DEFAULT("default"),

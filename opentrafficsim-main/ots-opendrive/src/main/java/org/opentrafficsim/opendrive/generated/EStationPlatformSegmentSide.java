@@ -24,7 +24,7 @@ import jakarta.xml.bind.annotation.XmlType;
  */
 @XmlType(name = "e_station_platform_segment_side")
 @XmlEnum
-@SuppressWarnings("all") public enum EStationPlatformSegmentSide {
+public enum EStationPlatformSegmentSide {
 
     @XmlEnumValue("left")
     LEFT("left"),

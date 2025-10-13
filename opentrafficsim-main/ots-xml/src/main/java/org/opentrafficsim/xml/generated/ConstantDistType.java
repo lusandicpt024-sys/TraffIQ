@@ -210,7 +210,7 @@ import org.opentrafficsim.xml.bindings.types.IntegerType;
     LinearDensityDistType.class,
     FrequencyDistType.class
 })
-@SuppressWarnings("all") public class ConstantDistType implements Serializable
+public class ConstantDistType implements Serializable
 {
 
     private static final long serialVersionUID = 10102L;

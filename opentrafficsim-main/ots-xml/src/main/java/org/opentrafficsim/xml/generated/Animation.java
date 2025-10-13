@@ -49,7 +49,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "layer"
 })
 @XmlRootElement(name = "Animation")
-@SuppressWarnings("all") public class Animation
+public class Animation
     implements Serializable
 {
 

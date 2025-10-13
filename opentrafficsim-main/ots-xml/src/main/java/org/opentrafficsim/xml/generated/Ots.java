@@ -52,7 +52,7 @@ import org.opentrafficsim.xml.bindings.types.StringType;
     "animation"
 })
 @XmlRootElement(name = "Ots")
-@SuppressWarnings("all") public class Ots
+public class Ots
     implements Serializable
 {
 

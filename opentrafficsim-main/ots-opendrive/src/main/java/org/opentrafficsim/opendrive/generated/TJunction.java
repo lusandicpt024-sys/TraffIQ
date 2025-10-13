@@ -47,7 +47,7 @@ import jakarta.xml.bind.annotation.XmlType;
     "surface",
     "gAdditionalData"
 })
-@SuppressWarnings("all") public class TJunction
+public class TJunction
     extends OpenDriveElement
 {
 

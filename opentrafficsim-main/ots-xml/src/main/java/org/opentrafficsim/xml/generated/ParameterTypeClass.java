@@ -30,7 +30,7 @@ import org.opentrafficsim.xml.bindings.types.ClassType;
  */
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "ParameterTypeClass")
-@SuppressWarnings("all") public class ParameterTypeClass
+public class ParameterTypeClass
     extends ParameterType
     implements Serializable
 {

@@ -34,7 +34,7 @@ import org.opentrafficsim.xml.bindings.types.SpeedUnitType;
 @XmlSeeAlso({
     org.opentrafficsim.xml.generated.ModelType.ModelParameters.SpeedDist.class
 })
-@SuppressWarnings("all") public class SpeedDistType
+public class SpeedDistType
     extends ConstantDistType
     implements Serializable
 {
